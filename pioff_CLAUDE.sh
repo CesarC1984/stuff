@@ -10,7 +10,7 @@ set -euo pipefail
 
 # ---------- Configuración ----------
 REMOTE_HOST="pi@pi4"
-MOUNTS=(/nfs /fbsd /shared)
+MOUNTS=(/nfs /music /pishare
 WAIT_SECONDS=5
 SSH_TIMEOUT=5
 LOCKFILE="/tmp/pioff.lock"
