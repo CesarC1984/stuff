@@ -6,7 +6,7 @@
 echo "A continuacion se creará el grupo nas con el GID 2000 para usuario cesar y se agregará al usuario cesar a dicho grupoi. Posiblemente sea necesario reiniciar sistema"
 sleep 3
 sudo groupadd -aG 2000 nas
-sudo usermod -aG nas cesar
+sudo usermod -aG nas $USER
 
 echo "A continuacion se crearan los directorios /nfs /pishare /music en la raiz con permisos 000"
 sudo mkdir -m 000 /nfs /pishare /music
