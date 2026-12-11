@@ -12,5 +12,16 @@ echo "A continuacion se crearan los directorios /nfs /pishare /music en la raiz 
 sudo mkdir -m 000 /nfs /pishare /music
 
 #Prepara paquetes
-sudo omarchy pkg add brave-bin zen-browser-bin keepassxc nfs-utils cifs-utils
+sudo omarchy pkg add brave-bin zen-browser-bin keepassxc nfs-utils cifs-utils aws-cli terraform lmstudio-bin veracrypt vim virt-manager qemu-full
+
+#Prepara a usuario para VirtManager
+sudo usermod -aG libvirt $USER
+id $USER
+
+#Instala el plugin Spaces
+omarchy plugin add https://github.com/tornikegomareli/omarchy-spaces.git --enable
+
+#Instala tema Aetheria
+omarchy-theme-install https://github.com/JJDizz1L/aetheria.git
+
 
